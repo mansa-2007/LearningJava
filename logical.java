@@ -3,12 +3,12 @@ public class logical {
         int x=7;
         int y=5;
 
-        // int a=5;
-        // int b=6;
+        int a=5;
+        int b=6;
 
-    //    boolean result= x<y ||  a<b;
+       boolean result= x<y ||  a<b;
 
-       boolean result = x<y;
+    //    boolean result = x<y;
         System.out.println(!result);
     }
 }
